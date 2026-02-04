@@ -47,10 +47,11 @@ code {
 
 @layer base {
     * {
-        @apply border-border;
+        border-color: rgb(230 230 250);
     }
     body {
-        @apply bg-background text-foreground;
+        background-color: rgb(253 251 255);
+        color: rgb(26 22 37);
     }
 }
 
