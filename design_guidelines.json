@@ -1,0 +1,168 @@
+{
+  "brand_identity": {
+    "name": "Neuron Spark",
+    "mission": "Empower YKS students with a focused, distraction-free study environment.",
+    "values": ["Focus", "Clarity", "Calm", "Progress"],
+    "voice": "Encouraging, Professional, Minimalist, Direct",
+    "target_audience": "YKS Students (15-18 years old)",
+    "emotional_tone": "Calm confidence, organized wisdom"
+  },
+  "design_system": {
+    "theme": {
+      "default": "light",
+      "strategy": "Light mode optimized for study focus. Dark mode available but secondary."
+    },
+    "colors": {
+      "palette_name": "Lilac Interface Bloom",
+      "primary": {
+        "DEFAULT": "#9966CC",
+        "foreground": "#FFFFFF",
+        "hover": "#8A55BF",
+        "active": "#7B44AB",
+        "description": "Amethyst - Used for primary actions, buttons, and key highlights."
+      },
+      "secondary": {
+        "DEFAULT": "#A49AE0",
+        "foreground": "#FFFFFF",
+        "description": "Muted Lilac - Used for secondary actions, progress bars, and accents."
+      },
+      "background": {
+        "DEFAULT": "#FDFBFF",
+        "paper": "#FFFFFF",
+        "subtle": "#F4F1FA",
+        "description": "Very pale lilac tint for main background to reduce eye strain compared to pure white."
+      },
+      "text": {
+        "primary": "#1A1625",
+        "secondary": "#6B6675",
+        "muted": "#9CA3AF",
+        "description": "Deep Purple-Black for high contrast and readability."
+      },
+      "border": {
+        "DEFAULT": "#E6E6FA",
+        "focus": "#9966CC"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Plus Jakarta Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground"
+      },
+      "rules": "No 'Inter' for headings. Use 'Outfit' for a modern, friendly, yet geometric look."
+    },
+    "spacing": {
+      "scale": "Generous. Use p-6, p-8, p-12 for containers. Gap-6 or Gap-8 for grids.",
+      "container_padding": "px-4 md:px-8 lg:px-12",
+      "section_spacing": "py-16 md:py-24"
+    },
+    "radius": {
+      "default": "0.75rem",
+      "button": "9999px",
+      "card": "1rem",
+      "input": "0.5rem"
+    },
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(153, 102, 204, 0.1)",
+      "hover": "0 10px 25px -5px rgba(153, 102, 204, 0.15)",
+      "card": "0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.1)"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 font-medium transition-all shadow-soft hover:shadow-hover hover:-translate-y-0.5",
+      "secondary": "bg-secondary/10 text-primary hover:bg-secondary/20 rounded-full px-6 py-6 font-medium transition-all",
+      "ghost": "hover:bg-primary/5 text-foreground hover:text-primary rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "style": "bg-white border border-border/60 shadow-card rounded-2xl p-6 hover:border-primary/20 transition-colors",
+      "dashboard_widget": "h-full flex flex-col justify-between"
+    },
+    "inputs": {
+      "style": "bg-white border-border focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-lg h-12 px-4 transition-all"
+    },
+    "navigation": {
+      "style": "backdrop-blur-xl bg-white/70 border-b border-white/20 sticky top-0 z-50",
+      "link": "text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+    }
+  },
+  "layouts": {
+    "landing_page": {
+      "hero": {
+        "structure": "Split layout or Centered with large visual. Emphasis on 'Focus' and 'Simplicity'.",
+        "image_style": "Soft edges, perhaps masked with a blob shape or rounded rectangle."
+      },
+      "features": {
+        "structure": "Grid of 3 cards. Minimal icons. Short, punchy text."
+      }
+    },
+    "dashboard": {
+      "grid_system": "Bento Grid (CSS Grid)",
+      "areas": [
+        "welcome_header (col-span-full)",
+        "todays_focus (col-span-1 md:col-span-2 row-span-2)",
+        "weekly_progress (col-span-1 md:col-span-2)",
+        "quick_actions (col-span-1)",
+        "upcoming_tasks (col-span-1 md:col-span-3)"
+      ]
+    },
+    "room": {
+      "structure": "Focus Mode. Minimal UI. Timer is the hero element (center). Chat is collapsible sidebar.",
+      "timer_style": "Large, thin font (e.g., tabular-nums text-8xl). Minimal controls."
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_student": {
+        "url": "https://images.unsplash.com/photo-1767102060241-130cb9260718?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxmb2N1c2VkJTIwc3R1ZGVudCUyMHN0dWR5aW5nJTIwbGlicmFyeXxlbnwwfHx8fDE3NzAyMjkzNTB8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Student focused on studying in a library",
+        "usage": "Landing page hero section"
+      },
+      "study_environment": {
+        "url": "https://images.unsplash.com/photo-1751200065697-4461cc2b43cb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZGVzayUyMHNldHVwJTIwc3R1ZHl8ZW58MHx8fHwxNzcwMjI5MzUzfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Minimalist desk setup",
+        "usage": "Features section or 'Create your space' context"
+      },
+      "group_study": {
+        "url": "https://images.unsplash.com/photo-1589872880544-76e896b0592c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHxmb2N1c2VkJTIwc3R1ZGVudCUyMHN0dWR5aW5nJTIwbGlicmFyeXxlbnwwfHx8fDE3NzAyMjkzNTB8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Students studying together",
+        "usage": "Online Rooms feature section"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred_icons": ["Brain", "Sparkles", "Timer", "Calendar", "Users", "CheckCircle2", "LayoutDashboard"]
+    }
+  },
+  "universal_guidelines": [
+    "NO GRADIENTS for backgrounds. Use solid, soft colors or subtle noise textures.",
+    "NO 'INTER' FONT for headings. Use 'Outfit'.",
+    "NO GENERIC PURPLE (#800080). Use the specific 'Lilac Interface Bloom' palette.",
+    "Use 'sonner' for all toast notifications.",
+    "Ensure all interactive elements have 'data-testid'.",
+    "Use 'framer-motion' for subtle entrance animations (fade-in, slide-up).",
+    "Dashboard widgets must have a consistent height and padding.",
+    "Forms must use 'react-hook-form' with 'zod' validation (via Shadcn Form).",
+    "Do not use complex 3D unless absolutely necessary. Keep it 2D and clean."
+  ],
+  "instructions_to_main_agent": {
+    "setup": "Install 'lucide-react', 'framer-motion', 'clsx', 'tailwind-merge' if not present. Add 'Outfit' and 'Plus Jakarta Sans' via Google Fonts.",
+    "styling": "Update 'tailwind.config.js' with the custom colors and font families immediately.",
+    "layout": "Implement the Bento Grid for the dashboard. It is the core visual structure.",
+    "components": "Customize Shadcn components in 'components/ui' to match the radius and border colors defined in 'design_system'."
+  }
+}
